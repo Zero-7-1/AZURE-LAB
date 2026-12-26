@@ -92,4 +92,4 @@
 **Step 2:** To delete the VM, click on delete option on the same tab line of VM menu. By default it will delete the disk on which the VM was created but we can also delete the associated resources if not used anymore.
 ![Delete the VM](./Snaps/Screenshot%202026-12-26%20111423.png)
 
-------------------------------------------------------------------- END OF THE LAB 👨🏻‍💻
+## END OF THE LAB 👨🏻‍💻 👆🏻⚠️⚠️⚠️⚠️⚠️⚠️⚠️
