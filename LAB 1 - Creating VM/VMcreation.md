@@ -1,7 +1,9 @@
 # GOAL OF THE LAB
 
 🥅 **Deploy a Windows VM to Azure**
+
 🥅 **Connect and Login to VM Server**
+
 🥅 **Stop and Delete Created VM**
 
 - Step 1: Under Azure Services in the Azure Portal we can click on the Virtual Machines menu. It will open the VM page of the portal, click on create option. For now we will go with first option. We can also search for the Virtual Machine using portal's search bar.
