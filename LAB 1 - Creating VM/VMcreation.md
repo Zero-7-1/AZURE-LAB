@@ -77,4 +77,17 @@
 ![Connect VmM](./Snaps/Screenshot%202026-12-26%20104128.png)
 ![Connect VmM](./Snaps/Screenshot%202026-12-26%20104325.png)
 
-**Step 2:** We need to have remote desktop ready on our local machine which is bulilt in by Windows.
+**Step 2:** We need to have remote desktop ready on our local machine which is bulilt in by Windows. Download the RDP file shown on Azure Portal. Alternavtive if RDP missing on local machine is to install Windows App.
+![RDP File Download](./Snaps/Screenshot%202026-12-26%20104951.png)
+
+**Step 3:** After downloading the RDP file double click and it will automatically open in RDP session and will prompt to enter the set password. After entering the credentials we now are inside our created windows server on Azure VM.
+![Connecting via RDP](./Snaps/Screenshot%202026-12-26%20110336.png)
+![Connecting via RDP](./Snaps/Screenshot%202026-12-26%20110420.png)
+
+## Stopping and Deleting Created VM
+
+**Step 1:** Go to creatd VM menu and there we can find an option to Stop the VM. This stops the VM and does not cost us.
+![Stop the VM](./Snaps/Screenshot%202026-12-26%20111028.png)
+
+**Step 2:** To delete the VM, click on delete option on the same tab line of VM menu. By default it will delete the disk on which the VM was created but we can also delete the associated resources if not used anymore.
+![Delete the VM](./Snaps/Screenshot%202026-12-26%20111423.png)
