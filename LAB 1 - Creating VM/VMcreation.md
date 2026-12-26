@@ -70,3 +70,11 @@
 ![Review details VM creation](./Snaps/Screenshot%202026-11-21%20195527.png)
 ![VM creation](./Snaps/Screenshot%202026-11-21%20195553.png)
 ![VM Created](./Snaps/Screenshot%202026-11-21%20195850.png)
+
+## Connecting to created Virtual Machine
+
+**Step 1:** Open the created VM by clicking on Resources and click on Connect.
+![Connect VmM](./Snaps/Screenshot%202026-12-26%20104128.png)
+![Connect VmM](./Snaps/Screenshot%202026-12-26%20104325.png)
+
+**Step 2:** We need to have remote desktop ready on our local machine which is bulilt in by Windows.
